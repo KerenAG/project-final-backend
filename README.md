@@ -1,6 +1,4 @@
-# project-final-backend
-Backend del Sistema de Gestión de Proyectos con Análisis Predictivo. Hecho con FastAPI y Python. Usa PostgreSQL, SQLAlchemy y Alembic. Incluye JWT para autenticación y preparación para Machine Learning con Scikit-learn.
-# README BACKEND - PredictApp API
+# PredictApp API
 
 ## Descripción
 PredictApp API es el backend del sistema de gestión de proyectos con enfoque en análisis predictivo. Está desarrollado con FastAPI y organizado de forma modular para facilitar su escalabilidad, mantenimiento e integración con el frontend.
